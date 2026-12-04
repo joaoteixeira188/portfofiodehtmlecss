@@ -3,56 +3,62 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="estilo.css">
-  <title>Página 1</title>
+    <link rel="stylesheet" href="estilo.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Início</title>
 </head>
-<body>
+<body class="bg-slate-50 text-slate-800">
   <header>
-    <nav>
-      <a href="index.html">Início</a>
-      <a href="sobremim.html">Sobre mim</a>
-      <a href="contato.html">Contato</a>
+    <nav class="bg-slate-900">
+      <a href="index.html" class="bg-violet-600 text-white hover:bg-violet-500">Início</a>
+      <a href="sobremim.html" class="bg-violet-600 text-white hover:bg-violet-500">Sobre mim</a>
+      <a href="contato.html" class="bg-violet-600 text-white hover:bg-violet-500">Contato</a>
     </nav>
   </header>
+
   <main>
-    <div class="comeco">
-      <img src="img/minhafoto.png" alt="Uma foto minha">
+    <div class="comeco bg-slate-800 text-slate-100">
+      <img src="img/minhafoto.png" alt="Uma foto minha" class="border-4 border-violet-500">
       <div class="eu">
-        <h1>João Davi de Oliveira Teixeira</h1>
-        <p>Tentando ser melhor a cada dia</p>
+        <h1 class="text-white">João Davi de Oliveira Teixeira</h1>
+        <p class="text-slate-300">Tentando ser melhor a cada dia</p>
       </div>
     </div>
-    <section class="tec">
-      <h2>Tecnologias</h2>
+
+    <section class="tec bg-slate-50">
+      <h2 class="text-violet-700">Tecnologias</h2>
       <div class="icones">
-      <img src="img/fotohtml.png" alt="Uma foto html">
-      <img src="img/fotocss.png" alt="Uma foto css">
-      <img src="img/fotophp.png" alt="Uma foto php">
+        <img src="img/fotohtml.png" alt="HTML" class="bg-white border border-slate-200">
+        <img src="img/fotocss.png" alt="CSS" class="bg-white border border-slate-200">
+        <img src="img/fotophp.png" alt="PHP" class="bg-white border border-slate-200">
       </div>
     </section>
-    <section class=ferra>
-      <h2>Ferramentas</h2>
-      <div class=icones2>
-        <img src="img/fotovscode.jpg" alt="Uma foto visual studio code">
-        <img src="img/fotogit.jpg" alt="Uma foto git">
+
+    <section class="ferra bg-slate-50">
+      <h2 class="text-violet-700">Ferramentas</h2>
+      <div class="icones2">
+        <img src="img/fotovscode.jpg" alt="VS Code" class="bg-white border border-slate-200">
+        <img src="img/fotogit.jpg" alt="Git" class="bg-white border border-slate-200">
       </div>
     </section>
-    <section class="projetos">
-      <h2>Meus projetos</h2>
-    <div class="links">
-      <a href="https://github.com/joaoteixeira188" target="_blank">
-        <img src="img/linkfotogithub.png" alt="Uma foto do link para o github">
-        Meu Github
-      </a>
-      <a href="https://github.com/joaoteixeira188/listaphp.git" target="_blank">
-        <img src="img/fotophp.png" alt="Uma foto do link de php">
-        Lista php
-      </a>
+
+    <section class="projetos bg-slate-50">
+      <h2 class="text-violet-700">Meus projetos</h2>
+      <div class="links">
+        <a href="https://github.com/joaoteixeira188" target="_blank" class="bg-white text-slate-800 border border-slate-200 hover:bg-violet-100 hover:border-violet-300">
+          <img src="img/linkfotogithub.png" alt="GitHub">
+          Meu Github
+        </a>
+        <a href="https://github.com/joaoteixeira188/listaphp.git" target="_blank" class="bg-white text-slate-800 border border-slate-200 hover:bg-violet-100 hover:border-violet-300">
+          <img src="img/fotophp.png" alt="Lista PHP">
+          Lista php
+        </a>
       </div>
     </section>
   </main>
-    <footer>
-        <p>&copy; 2026 João Davi de Oliveira Teixeira - Portfólio desenvolvido na disciplina de HTML/CSS</p>
-    </footer>
+
+  <footer class="bg-slate-900 text-slate-300">
+    <p>&copy; 2026 João Davi de Oliveira Teixeira - Portfólio desenvolvido na disciplina de HTML/CSS</p>
+  </footer>
 </body>
 </html>
